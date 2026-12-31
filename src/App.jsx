@@ -1,11 +1,10 @@
 import {profile} from './data/portfolio'
+import Hero from './sections/Hero';
 
 function App() {
     return (
         <main>
-            <h1>{profile.name}</h1>
-            <h2>{profile.major}</h2>
-            <p>{profile.university}</p>
+            <Hero profile={profile} />
         </main>
     );
 }

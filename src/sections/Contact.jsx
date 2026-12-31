@@ -11,3 +11,5 @@ function Contact ({ contact}){
         </section>
     )
 }
+
+export default Contact;

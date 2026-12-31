@@ -6,6 +6,13 @@ export const profile = {
 };
 //JavaScript objects are dynamically typed and more flexible (than c++ structs)
 
+export const contact = {
+    email: "reve.meili@example.com",
+    phone: "123-456-7890",
+    linkedin: "https://www.linkedin.com/in/reve-meili/",
+    github: "https://github.com/revemeili"
+};
+
 export const education = [
     {
         id: "virginia-tech-bs",

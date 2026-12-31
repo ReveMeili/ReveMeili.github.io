@@ -1,10 +1,12 @@
-import {profile, education, experiences, tools, languages, skills} from './data/portfolio'
+import {profile, education, experiences, tools, languages, skills, contact} from './data/portfolio'
 import Hero from './sections/Hero';
-import Education from './sections/education'; 
-import Experiences from './sections/experiences';
-import Tools from './sections/tools';
-import Languages from './sections/languages';
-import Skills from './sections/skills';
+import Education from './sections/Education'; 
+import Experiences from './sections/Experiences';
+import Tools from './sections/Tools';
+import Languages from './sections/Languages';
+import Skills from './sections/Skills';
+import Contact from './sections/Contact';
+import Projects from './sections/Projects';
 
 
 function App() {
@@ -13,9 +15,11 @@ function App() {
             <Hero profile={profile} />
             <Education education={education} />
             <Experiences experiences={experiences} />
+            <Projects projects={projects} />
             <Tools tools={tools} />
             <Languages languages={languages} />
             <Skills skills={skills} />
+            <Contact contact={contact} />
         </main>
     );
 }
